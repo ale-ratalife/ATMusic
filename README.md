@@ -1,152 +1,139 @@
 # AT Music
 
-*Made by Ale Téllez. A GPL-3.0 fork of Orpheon by kota-zo, with the Melzo extensions included.*
+*Hecho por Ale Téllez.*
 
-> AT Music keeps Orpheon's copyright and GPL-3.0 license notices. The source stays GPL-3.0: if you share this app, share this source too and credit Orpheon.
-
-*Coming from Myspoti? Update it to 2.4.1: it offers to install Orpheon, a new app next to it. Betas are on the [releases page](https://github.com/kota-zo/myspoti/releases).*
-
-[![Orpheon: 1.0.0](https://img.shields.io/badge/Orpheon-1.0.0-blue)](https://github.com/kota-zo/Orpheon/releases/tag/v1.0.0)
-[![License: GPL-3.0](https://img.shields.io/github/license/kota-zo/myspoti)](LICENSE)
-[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/jXKnGVFnGS)
-
-**An extension-based music player for Android, Android TV and Wear OS.** The sound comes from your own files, Live Radio, or the extensions you choose to install; songs, albums and artists are described by public catalogs (Deezer, iTunes, MusicBrainz).
+**Un reproductor de música para Android, Android TV y Wear OS, basado en extensiones.** El sonido viene de tus propios archivos, de Live Radio o de las extensiones que instales; las canciones, álbumes y artistas se describen con catálogos públicos (Deezer, iTunes, MusicBrainz).
 
 > [!NOTE]
-> Orpheon hosts no content and ships no audio or download source. Extensions are made and published by third parties, and installing one is your choice: you are responsible for the sources you use, and for having the right to use them. Orpheon does not condone piracy, and is not affiliated with any streaming service or content provider.
+> AT Music no aloja contenido y no trae ninguna fuente de audio ni de descargas. Las extensiones las hacen y publican terceros, e instalarlas es tu decisión: tú eres responsable de las fuentes que uses y de tener derecho a usarlas. AT Music no apoya la piratería y no está afiliado a ningún servicio de streaming ni proveedor de contenido.
 
 <p align="center">
-  <img src="docs/screenshots/banner.jpg" alt="Orpheon in its two looks: the Immersive home and player, the Classic player and an artist page" width="100%">
+  <img src="docs/screenshots/banner.jpg" alt="AT Music en sus dos estilos: Inicio y reproductor Immersive, reproductor Classic y una página de artista" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/kota-zo/Orpheon/releases/tag/v1.0.0"><b>⬇ Download Orpheon 1.0.0</b></a>
+  <a href="https://github.com/ale-ratalife/ATMusic/releases/tag/v1.0.0"><b>⬇ Descargar AT Music 1.0.0</b></a>
 </p>
 
-<p align="center"><sub>The Immersive look comes from <a href="https://github.com/kushagrasinghx/BitChord">BitChord</a>: see <a href="#bitchord">Credits</a>.</sub></p>
+[![AT Music: 1.0.0](https://img.shields.io/badge/AT%20Music-1.0.0-blue)](https://github.com/ale-ratalife/ATMusic/releases/tag/v1.0.0)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue)](LICENSE)
 
 <p align="center">
-  <a href="https://ko-fi.com/myspoti"><img src="https://storage.ko-fi.com/cdn/kofi6.png?v=6" alt="Support Orpheon on Ko-fi" height="56"></a>
-  <a href="https://github.com/sponsors/kota-zo"><img src="https://img.shields.io/badge/Sponsor_on_GitHub-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor kota-zo on GitHub" height="56"></a>
+  <a href="https://www.paypal.com/ncp/payment/JUTWA7QUUUTFS"><img src="https://www.paypalobjects.com/paypal-ui/logos/svg/paypal-color.svg" alt="Donar con PayPal" height="40"></a>
 </p>
 
-## Why Orpheon
+## Por qué AT Music
 
-### 🧩 Built on extensions
-Orpheon is a player first. Lyrics, sound and downloads can come from extensions: small scripts, written by other people, that run in a sandbox and only do what they asked for when you installed them. You pick them, you order them, you turn them off. Orpheon has no source of its own; an extension's files come from where its author says, and Orpheon keeps them encrypted on your phone.
+### Hecho con extensiones
+AT Music es primero un reproductor. Las letras, el sonido y las descargas pueden venir de extensiones: pequeños scripts, escritos por otras personas, que corren en una caja de seguridad y solo hacen lo que pediste al instalarlos. Tú los eliges, los ordenas y los apagas. AT Music no tiene fuente propia; los archivos de una extensión vienen de donde su autor dice, y AT Music los guarda cifrados en tu teléfono.
 
-### 🎧 Your music, your way
-Search, albums and artists from public catalogs, your files, Live Radio and Android Auto, in Orpheon's own Classic and Immersive looks, plus **word-by-word lyrics**, **song meanings from Genius** and AutoMix.
+### 🎧 Tu música, a tu manera
+Búsqueda, álbumes y artistas de catálogos públicos, tus archivos, Live Radio y Android Auto, en los estilos Classic e Immersive de AT Music, más **letras palabra por palabra**, **significado de las canciones de Genius** y AutoMix.
 
-## What is it?
+## Qué es
 
-Orpheon is a music player for Android that you install yourself. It needs no account: it plays the files on your phone, Live Radio, and what the extensions you install bring. Songs found in a search are described by public catalogs (Deezer, iTunes, MusicBrainz) and play from your audio-source extensions; a song that no source has is not played.
+AT Music es un reproductor de música para Android que instalas tú. No necesita cuenta: reproduce los archivos de tu teléfono, Live Radio y lo que traigan las extensiones que instales. Las canciones de una búsqueda se describen con catálogos públicos (Deezer, iTunes, MusicBrainz) y suenan desde tus extensiones de audio; una canción que ninguna fuente tiene no se reproduce.
 
-## Get started
+## Cómo empezar
 
-1. Download the APK and open it (Android 7.0 or later). Android asks once to allow installs from your browser or file manager.
-2. Tap **Get started**, and choose a music account or none.
-3. Pick the sound quality, allow what you want (notifications, Bluetooth, local files…), and you are in.
+1. Descarga el APK y ábrelo (Android 7.0 o superior). Android pide una vez permiso para instalar desde tu navegador o gestor de archivos.
+2. Toca **Comenzar** y elige una cuenta de música o ninguna.
+3. Elige la calidad de sonido, permite lo que quieras (notificaciones, Bluetooth, archivos locales…) y ya estás dentro.
 
-New versions are offered inside the app: one tap downloads and installs them.
+AT Music trae dos extensiones de Melzo ya instaladas: **Melzo Extension** y **Melzo JioSaavn**. Se instalan solas unos segundos después de la primera apertura.
 
-Each release carries four APKs:
-- `Orpheon-<version>-ARMv8.apk`: almost every phone from the last ten years (64-bit). When in doubt, take this one.
-- `Orpheon-<version>-ARMv7.apk`: older or entry-level 32-bit phones (an app such as CPU-Z or Device Info shows which one yours is; if ARMv8 refuses to install, take this one).
-- `Orpheon-<version>-universal.apk`: both in one, larger.
-- `Orpheon-<version>-TV.apk`: Android TV and Google TV (the same app; on a TV it opens its TV screens).
+Las versiones nuevas se ofrecen dentro de la app: con un toque se descargan y se instalan.
 
-Betas are `Orpheon-Beta-<version>-...`. The in-app update picks the right one by itself.
+Cada versión trae cuatro APK:
+- `ATMusic-<versión>-ARMv8.apk`: casi cualquier teléfono de los últimos diez años (64 bits). Si dudas, usa este.
+- `ATMusic-<versión>-ARMv7.apk`: teléfonos viejos o de gama baja de 32 bits (una app como CPU-Z o Device Info te dice cuál tienes; si el ARMv8 no se instala, usa este).
+- `ATMusic-<versión>-universal.apk`: los dos en uno, más pesado.
+- `ATMusic-<versión>-TV.apk`: Android TV y Google TV (la misma app; en un televisor abre sus pantallas de TV).
 
-Orpheon is a new app next to Myspoti 2.4 and earlier (`app.myspoti`, `app.myspoti.stable`): Myspoti's update button opens this page instead of installing it, as Android cannot install one app over the other. Install Orpheon, then uninstall Myspoti when you no longer need it.
+Las betas son `ATMusic-Beta-<versión>-...`. La actualización dentro de la app elige la correcta sola.
 
-Obtainium (add `https://github.com/kota-zo/myspoti`; the stable app and the beta app are two apps):
-- **Stable** (`app.orpheon`): leave "Include prereleases" off and set the APK filter to `^Orpheon-[0-9].*-ARMv8\.apk$` (or `-ARMv7`, `-TV`).
-- **Beta** (`app.orpheon.beta`): turn "Include prereleases" on and set the APK filter to `^Orpheon-Beta-.*-ARMv8\.apk$` (or `-ARMv7`, `-TV`).
-- Betas are named `<next version>-beta.<n>` (`1.0.1-beta.1`, then `1.0.1-beta.2`...), marked prerelease on GitHub, and always newer than the last stable.
+## Qué tienes
 
-## What you get
+**Escuchar**
+- Búsqueda, páginas de artista y de álbum desde catálogos públicos (Deezer, iTunes, MusicBrainz, en el orden que elijas en Ajustes).
+- Elige cualquier canción: aleatorio (el propio de AT Music reproduce cada canción una vez antes de repetir), la cola (arrastra para reordenar), repetir (todo, la canción siempre, la canción una vez), fundido entre canciones, AutoMix, temporizador.
+- Un **ecualizador** de 10 bandas con presets, velocidad de reproducción y saltar silencio; **Stats for nerds** muestra el códec, la frecuencia, la profundidad de bits, el bitrate y la salida de lo que suena.
+- Bluetooth con el nombre de tus audífonos, pantalla de bloqueo, notificación, widget y Android Auto.
 
-**Listening**
-- Search, artist and album pages from public catalogs (Deezer, iTunes, MusicBrainz, in the order you choose in Settings).
-- Pick any song: shuffle (Orpheon's own plays every song once before any repeats), the queue (drag to reorder), repeat (all, the song for good, the song once), crossfade, AutoMix, sleep timer.
-- A 10-band **equalizer** with presets, playback speed and skip silence; **Stats for nerds** shows the codec, sample rate, bit depth, bitrate and output of what plays.
-- Bluetooth with your headphones' name, lock screen, notification, widget and Android Auto.
+**Letras**
+- Letras sincronizadas, palabra por palabra cuando una fuente tiene los tiempos (o línea por línea, tú eliges en Ajustes), con traducción.
+- **Significado de las canciones de Genius**: un foco para la historia de la canción y un toque largo en una línea subrayada para su explicación, traducida a tu idioma.
 
-**Lyrics**
-- Synced lyrics, word by word when a source has the timing (or line by line, your choice in Settings), with translation.
-- **Song meanings from Genius**: a light bulb for the story of the song, and a long press on an underlined line for its explanation, translated into your language.
+**Sin conexión**
+- Con una extensión de descargas que hayas instalado: guarda canciones, álbumes y listas en el teléfono, en los formatos que ofrezca la extensión (o recodificados a AAC pequeño en el teléfono).
+- Las descargas van cifradas y se quedan en AT Music. Una lista descargada sigue los cambios de la lista.
+- Tus archivos de audio locales también.
 
-**Offline**
-- With a download-source extension you installed: keep songs, albums and playlists on the phone, in the formats the extension offers (or re-encoded to small AAC on the phone).
-- Downloads are encrypted and stay in Orpheon. A downloaded list follows the list's changes.
-- Your local audio files too.
+**Extensiones**
+- Scripts escritos por otras personas, en una caja de seguridad: letras de otras fuentes, de dónde viene el audio o las descargas de una canción, secciones de Inicio, entradas de menú.
+- Al instalar se muestra qué hará una extensión (cada acción con la razón de su autor, las críticas marcadas) y pide una marca: la instalas bajo tu responsabilidad. Una extensión recibe todas las acciones que lista, o no se instala; una actualización que pide más espera tu OK y muestra solo lo que cambia.
+- Una extensión de audio reproduce canciones de un servicio o servidor al que tengas acceso; una canción que ninguna tiene no se reproduce. Usa solo fuentes que tengas derecho a usar.
+- Una extensión puede traer sus propios ajustes a Ajustes, Reproducción o Descargas (su calidad, por red si quiere): la primera fuente del orden muestra los suyos.
+- ¿Nuevo en extensiones? [La guía de usuario](docs/extensions/GUIDE.md): los tipos, instalar una, el orden de las fuentes y qué hacer cuando una no funciona (Android Auto y Android TV también).
+- Para autores: [la API de extensiones](docs/extensions/API.md) y un ejecutor de escritorio para probar sin teléfono.
 
-**Extensions**
-- Scripts written by other people, in a sandbox: lyrics from other sources, where a song's audio or download comes from, Home sections, menu entries.
-- Installing shows what an extension will do (each action with its author's reason, the critical ones marked) and asks for one tick: you install it on your own responsibility. An extension gets every action it lists, or is not installed; an update that asks for more waits for your OK and shows only what changes.
-- An audio-source extension plays songs from a service or a server you have access to; a song none has is not played. Use only sources you have the right to use.
-- An extension can bring its own settings to Settings, Playback or Downloads (its quality, per network if it likes): the first source of the order shows its own.
-- New to extensions? [The user guide](docs/extensions/GUIDE.md): the kinds, installing one, the order of the sources, and what to do when one does not work (Android Auto and Android TV too).
-- For authors: [the extensions API](docs/extensions/API.md), and a desktop runner to test without a phone.
+**Y además**
+- Tu resumen: tus canciones, artistas y álbumes más escuchados, guardados en tu teléfono.
+- **Live Radio**, apagado hasta que lo enciendas (Ajustes, Reproducción): radio por internet del directorio gratuito [Radio Browser](https://www.radio-browser.info), solo streams https, favoritos guardados en tu teléfono. Las búsquedas van a Radio Browser, y el logo y el stream de cada estación vienen del servidor de esa estación.
+- 69 idiomas y variantes regionales, siguiendo el teléfono o elegidos a mano.
+- Ahorro de datos, ahorro de batería, negro AMOLED, color de acento.
 
-**And also**
-- Your recap: your top songs, artists and albums, kept on your phone.
-- **Live Radio**, off until you turn it on (Settings, Playback): internet radio from the free [Radio Browser](https://www.radio-browser.info) directory, https streams only, favorites kept on your phone. Searches go to Radio Browser, and each station's logo and stream come from that station's own server.
-- 69 languages and regional variants, following the phone or picked by hand.
-- Data saver, battery saver, AMOLED black, accent colour.
+## Capturas
 
-## Screenshots
-
-Two looks, switched in Settings, Display.
+Dos estilos, se cambian en Ajustes, Pantalla.
 
 **Immersive**
 
-| Home | Player |
+| Inicio | Reproductor |
 |:---:|:---:|
-| <img src="docs/screenshots/immersive-home.jpg" width="200" alt="Immersive home"> | <img src="docs/screenshots/immersive-player.jpg" width="200" alt="Immersive player"> |
+| <img src="docs/screenshots/immersive-home.jpg" width="200" alt="Inicio Immersive"> | <img src="docs/screenshots/immersive-player.jpg" width="200" alt="Reproductor Immersive"> |
 
 **Classic**
 
-| Home | Player | Artist | Album |
+| Inicio | Reproductor | Artista | Álbum |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/home.jpg" width="200" alt="Classic home"> | <img src="docs/screenshots/player.jpg" width="200" alt="Classic player"> | <img src="docs/screenshots/artist.jpg" width="200" alt="Artist"> | <img src="docs/screenshots/album.jpg" width="200" alt="Album"> |
+| <img src="docs/screenshots/home.jpg" width="200" alt="Inicio Classic"> | <img src="docs/screenshots/player.jpg" width="200" alt="Reproductor Classic"> | <img src="docs/screenshots/artist.jpg" width="200" alt="Artista"> | <img src="docs/screenshots/album.jpg" width="200" alt="Álbum"> |
 
-## Questions
+## Preguntas
 
-**Where does the music come from?** From your own files, Live Radio, or an extension you installed. Orpheon ships no source: an extension's sound or files come from where its author says, under that author's responsibility and yours.
+**¿De dónde viene la música?** De tus propios archivos, de Live Radio o de una extensión que instalaste. AT Music no trae ninguna fuente: el sonido o los archivos de una extensión vienen de donde dice su autor, bajo su responsabilidad y la tuya.
 
-**What leaves my phone?** Searches and the pages they lead to are read from public catalogs (Deezer, iTunes, MusicBrainz). Lyrics are looked up on lyrics sites, song meanings on Genius, translations on Google Translate, and downloads on the hosts your download-source extension names (shown before you install it). Live Radio, once turned on, searches [Radio Browser](https://www.radio-browser.info) and loads each station's logo and stream from that station's own server. Nothing is sent to the developer.
+**¿Qué sale de mi teléfono?** Las búsquedas y las páginas a las que llevan se leen de catálogos públicos (Deezer, iTunes, MusicBrainz). Las letras se buscan en sitios de letras, los significados en Genius, las traducciones en Google Translate y las descargas en los hosts que nombre tu extensión de descargas (se muestra antes de instalarla). Live Radio, ya encendido, busca en [Radio Browser](https://www.radio-browser.info) y carga el logo y el stream de cada estación desde su propio servidor. No se envía nada al desarrollador.
 
-## Not included
+## No incluye
 
-- No DRM circumvention: Orpheon decrypts nothing for an extension.
-- No audio or download source of its own, and no content hosted.
-- No ad blocking, muting or skipping.
+- No evade DRM: AT Music no descifra nada para una extensión.
+- No trae fuente de audio ni de descargas propia, y no aloja contenido.
+- No bloquea anuncios, ni silencia, ni salta.
 
-## Disclaimer
+## Aviso
 
-The developer is not liable for any misuse of Orpheon or of the extensions people install in it, and is not affiliated with any streaming service or content provider. Use only sources you have the right to use. If you can, support artists by subscribing to the services you listen on, or by buying their music.
+El desarrollador no se hace responsable del mal uso de AT Music ni de las extensiones que la gente instale en ella, y no está afiliado a ningún servicio de streaming ni proveedor de contenido. Usa solo fuentes que tengas derecho a usar. Si puedes, apoya a los artistas suscribiéndote a los servicios donde escuchas, o comprando su música.
 
-## Support
+## Apoyo
 
-Orpheon is free and made in my spare time. If you enjoy it, you can support it on [Ko-fi](https://ko-fi.com/myspoti) or [GitHub Sponsors](https://github.com/sponsors/kota-zo), also from **About** in the app. Nothing is locked behind a donation.
+AT Music es gratis y se hace en el tiempo libre. Si te gusta, puedes apoyarlo por [PayPal](https://www.paypal.com/ncp/payment/JUTWA7QUUUTFS), también desde **Acerca de** en la app. Nada está bloqueado por una donación.
 
-News, help and ideas: the [Discord server](https://discord.gg/jXKnGVFnGS). Bugs and requests: [GitHub issues](https://github.com/kota-zo/myspoti/issues).
+Ayuda, noticias e ideas: [GitHub issues](https://github.com/ale-ratalife/ATMusic/issues).
 
-## For developers
+## Para desarrolladores
 
-The Android project is in `base/`, in these Gradle modules:
+El proyecto de Android está en `base/`, en estos módulos de Gradle:
 
-- **`:api`** is the contract the UI talks to: plain Kotlin models and interfaces (player, search, catalog, library, playlists, home, lyrics). Its base, `NeutralApi`, talks to no service at all.
-- **`:catalog`** answers searches and item pages from public metadata providers (Deezer, iTunes, MusicBrainz, and downloadable provider scripts).
-- **`:api-ytmusic`** and **`:api-web`**: the optional YouTube Music account.
-- **`:host-android`** is the playback service (media session, notification, Android Auto browsing) and the app's Android-only pieces (logbook).
-- **`:extensions`** is the sandbox third-party scripts run in (manifest, permissions, catalogue), plain JVM: an extension runs the same on a desktop. **`:extensions-cli`** is that desktop runner.
-- **`:automix`**, **`:pass`** (moving settings to another device) and **`:wear`** (Wear OS).
-- **`:app`** is the Compose UI, in its Classic and Immersive looks.
+- **`:api`** es el contrato con el que habla la interfaz: modelos e interfaces Kotlin (reproductor, búsqueda, catálogo, biblioteca, listas, inicio, letras). Su base, `NeutralApi`, no habla con ningún servicio.
+- **`:catalog`** responde búsquedas y páginas de elementos desde proveedores públicos de metadatos (Deezer, iTunes, MusicBrainz y scripts de proveedor descargables).
+- **`:api-ytmusic`** y **`:api-web`**: la cuenta opcional de YouTube Music.
+- **`:host-android`** es el servicio de reproducción (sesión multimedia, notificación, navegación de Android Auto) y las partes solo de Android de la app.
+- **`:extensions`** es la caja de seguridad donde corren los scripts de terceros (manifiesto, permisos, catálogo), JVM puro: una extensión corre igual en un escritorio. **`:extensions-cli`** es ese ejecutor de escritorio.
+- **`:automix`**, **`:pass`** (mover ajustes a otro dispositivo) y **`:wear`** (Wear OS).
+- **`:app`** es la interfaz en Compose, en sus estilos Classic e Immersive.
 
-Requirements: JDK 17+ and the Android SDK (compileSdk 37).
+Requisitos: JDK 17+ y el SDK de Android (compileSdk 37).
 
 ```bash
 cd base
@@ -154,31 +141,29 @@ cd base
 ./gradlew testDebugUnitTest
 ```
 
-Every push builds and tests on GitHub Actions. A `vX.Y.Z` tag publishes a stable APK in Releases and a `vX.Y.Z-beta.N` tag a beta one (a prerelease, `tools/check_tag.py` checks the number).
+Cada push compila y prueba en GitHub Actions. Una etiqueta `vX.Y.Z` publica un APK estable en Releases y una `vX.Y.Z-beta.N` uno beta (prerelease, `tools/check_tag.py` revisa el número).
 
-## Credits
+## Créditos
 
 ### BitChord
 
-Orpheon owes a lot to [BitChord](https://github.com/kushagrasinghx/BitChord) by kushagrasinghx and its contributors (GPL-3.0-or-later), in code:
-- **The Immersive look** is ported from it: the player and its mesh backdrop, the swept word-by-word lyrics, the queue panel, the glass tab bar, the top bars, the sheets, the motion and the Home, Search, Library, artist, album, playlist, profile and podcast pages.
-- **The equalizer** of the songs the app plays itself: its filters and the way a change glides.
+AT Music debe mucho a [BitChord](https://github.com/kushagrasinghx/BitChord) de kushagrasinghx y sus colaboradores (GPL-3.0-or-later), en el código:
+- **El estilo Immersive** está portado de ahí: el reproductor y su fondo de malla, las letras palabra por palabra, el panel de la cola, la barra de pestañas de vidrio, las barras superiores, las hojas, el movimiento y las páginas de Inicio, Búsqueda, Biblioteca, artista, álbum, lista, perfil y podcast.
+- **El ecualizador** de las canciones que la app reproduce sola: sus filtros y la forma en que un cambio se desliza.
 
-Every file taken from BitChord keeps its GPL-3.0-or-later header and names the BitChord file it comes from; the full list is in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md#bitchord--gpl-30-or-later). Thank you, BitChord.
+Cada archivo tomado de BitChord conserva su cabecera GPL-3.0-or-later y nombra el archivo de BitChord del que viene; la lista completa está en [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md#bitchord--gpl-30-or-later). Gracias, BitChord.
 
-### Others
+### Otros
 
-- UI derived from [Spotui](https://github.com/Spotui/Spotui) / [Metrolist](https://github.com/MetrolistGroup/Metrolist) (GPL-3.0); Spotui also gave the DASH-to-FLAC remux.
-- [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) (GPL-3.0): music videos.
-- [Reorderable](https://github.com/Calvin-LL/Reorderable) (Apache-2.0): dragging the rows of the queue.
-- Lyrics: [LRCLIB](https://lrclib.net), LyricsPlus, lrc.red, Kugou and NetEase; song meanings: [Genius](https://genius.com).
-- [Material Icons](https://github.com/google/material-design-icons) (Apache 2.0) and the [Manrope](https://github.com/googlefonts/manrope) font (SIL OFL 1.1, see `base/licenses/`).
+- Interfaz derivada de [Spotui](https://github.com/Spotui/Spotui) / [Metrolist](https://github.com/MetrolistGroup/Metrolist) (GPL-3.0); Spotui también dio el remux DASH a FLAC.
+- [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) (GPL-3.0): videos musicales.
+- [Reorderable](https://github.com/Calvin-LL/Reorderable) (Apache-2.0): arrastrar las filas de la cola.
+- Letras: [LRCLIB](https://lrclib.net), LyricsPlus, lrc.red, Kugou y NetEase; significados: [Genius](https://genius.com).
+- Extensiones de Melzo por [prakha194](https://github.com/prakha194).
+- [Material Icons](https://github.com/google/material-design-icons) (Apache 2.0) y la fuente [Manrope](https://github.com/googlefonts/manrope) (SIL OFL 1.1, ver `base/licenses/`).
 
-Full notices: [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+Avisos completos: [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
-## License
+## Licencia
 
-GPL-3.0. If you reuse this code, you must credit Orpheon, keep the license notices and
-publish your complete source under GPL-3.0. Closed-source or uncredited copies are
-violations and will be reported to the hosting platform (DMCA takedown). See also
-[`AGENTS.md`](AGENTS.md).
+GPL-3.0. El código base viene de proyectos GPL-3.0 anteriores, así que sus autores conservan su copyright. Si reutilizas este código, mantén los avisos de licencia y publica tu código completo bajo GPL-3.0.
